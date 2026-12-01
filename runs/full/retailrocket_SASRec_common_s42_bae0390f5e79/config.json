@@ -1,0 +1,24 @@
+{
+  "config": {
+    "mode": "full",
+    "seed": 42,
+    "max_users": null,
+    "epochs": 100,
+    "eval_every": 5,
+    "patience": 4,
+    "batch_size": 64,
+    "n_factors": 50,
+    "n_blocks": 2,
+    "n_heads": 1,
+    "max_len": 200,
+    "lr": 0.001,
+    "n_negatives": 128,
+    "device": "auto",
+    "protocol": "common"
+  },
+  "model": "SASRec",
+  "dataset": "retailrocket",
+  "pipeline": "1.0",
+  "code_sha256": "6ed8c2ed07429167886759666ea0c23e6cddd4b54b2ce3d0f4b60e520ddb085e",
+  "data_sha256": "3745aa83238b1e6d44d8fda209807899f420084398f94ddf745f3cbcfecbf9e7"
+}

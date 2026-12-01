@@ -1,0 +1,4 @@
+source,dataset,model,published_HR10,published_NDCG10,our_metric,comparison_status,our_NDCG10,run_mode
+SASRec paper,beauty,SASRec,0.4854,0.3219,sampled100_NDCG@10,Ориентир: sampler/реализация/loss отличаются,0.3315932861032129,full
+HSTU authors README,ml1m,HSTU,0.3097,0.172,full_NDCG@10,Ориентир: preprocessing/конфигурация отличаются,0.1827002247204484,full
+RecTools HSTU tutorial,ml1m,HSTU,0.322682,0.187915,full_NDCG@10,Реализация RecTools; настройки/время запроса отличаются,0.1827002247204484,full

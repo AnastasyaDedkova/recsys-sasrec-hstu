@@ -1,0 +1,16 @@
+{
+  "dataset": "ml1m",
+  "raw_events": 1000209,
+  "population_users": 6040,
+  "users": 6040,
+  "items": 3416,
+  "interactions": 999611,
+  "train": 987531,
+  "validation": 6040,
+  "test": 6040,
+  "mean_sequence": 165.49850993377484,
+  "density": 0.048448041549699894,
+  "train_catalog_test_coverage": 1.0,
+  "has_real_timestamps": true,
+  "mode": "full"
+}

@@ -1,0 +1,16 @@
+{
+  "dataset": "retailrocket",
+  "raw_events": 2664312,
+  "population_users": 22178,
+  "users": 22178,
+  "items": 17803,
+  "interactions": 240938,
+  "train": 196582,
+  "validation": 22178,
+  "test": 22178,
+  "mean_sequence": 10.863829019749302,
+  "density": 0.0006102246261725159,
+  "train_catalog_test_coverage": 0.9995941924429615,
+  "has_real_timestamps": true,
+  "mode": "full"
+}

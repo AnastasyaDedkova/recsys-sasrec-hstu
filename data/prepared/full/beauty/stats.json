@@ -1,0 +1,16 @@
+{
+  "dataset": "beauty",
+  "raw_events": 394908,
+  "population_users": 22363,
+  "users": 22363,
+  "items": 12101,
+  "interactions": 198502,
+  "train": 153776,
+  "validation": 22363,
+  "test": 22363,
+  "mean_sequence": 8.876358270357287,
+  "density": 0.0007335227064174272,
+  "train_catalog_test_coverage": 0.9938290926977597,
+  "has_real_timestamps": false,
+  "mode": "full"
+}

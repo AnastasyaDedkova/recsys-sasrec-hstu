@@ -1,0 +1,51 @@
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local environments and credentials
+.venv/
+.venv-*/
+venv/
+.env
+.env.*
+!.env.example
+.python-version
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Downloaded datasets and generated splits
+/data/raw/
+/data/prepared/*
+!/data/prepared/full/
+/data/prepared/full/*/*
+!/data/prepared/full/*/stats.json
+
+# Temporary experiments and inference outputs
+/runs/quick/
+/results/quick/
+/research_recompute/
+/demo_outputs/
+lightning_logs/
+wandb/
+*.log
+*.tmp
+*.part
+
+# Archives are published as release assets, not committed
+*.zip
+*.tar.gz
+*.7z
+
+# Keep the six saved best.ckpt files, configs, learning curves,
+# demo histories, per_user.csv and final metrics in runs/full and results/full.
